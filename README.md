@@ -157,6 +157,10 @@ npm run dev      # desktop build (Tauri) with hot reload
 npm run serve    # browser-only preview, no Tauri
 ```
 
+The browser preview needs `python3` on your `PATH`. Leave `npm run serve`
+running and open [http://localhost:1420](http://localhost:1420) in a
+WebGPU-capable browser.
+
 Changes to the Rust/wasm engine under `geometry-wasm/` need a rebuild before they show up
 in either mode:
 
